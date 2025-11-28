@@ -10,12 +10,18 @@ Synthetic Data Generation (SDG) based on Artificial Intelligence (AI) can transf
 ## 📚 Citation
 If you use this code or find our work useful in your research, please cite:
 ```bibtex
-@article{gatoula2025clinical,
-  title={Clinical Evaluation of Medical Image Synthesis: A Case Study in Wireless Capsule Endoscopy},
-  author={Gatoula, Panagiota and Diamantis, Dimitrios E and Koulaouzidis, Anastasios and Carretero, Cristina and Chetcuti-Zammit, Stefania and Valdivia, Pablo Cortegoso and Gonz{\'a}lez-Su{\'a}rez, Bego{\~n}a and Mussetto, Alessandro and Plevris, John and Robertson, Alexander and others},
-  journal={Scientific Reports},
-  year={2025},
-  publisher={Nature Publishing Group UK London}
+@article{Gatoula2025,
+  author    = {Panagiota Gatoula and Dimitrios E. Diamantis and Anastasios Koulaouzidis and Cristina Carretero and Stefania Chetcuti-Zammit and Pablo Cortegoso Valdivia and Bego{\~n}a Gonz{\'a}lez-Su{\'a}rez and Alessandro Mussetto and John Plevris and Alexander Robertson and Bruno Rosa and Ervin Toth and Dimitris K. Iakovidis},
+  title     = {Clinical evaluation of medical image synthesis: a case study in wireless capsule endoscopy},
+  journal   = {Scientific Reports},
+  year      = {2025},
+  volume    = {15},
+  number    = {1},
+  pages     = {35068},
+  doi       = {10.1038/s41598-025-14359-4},
+  url       = {https://doi.org/10.1038/s41598-025-14359-4},
+  issn      = {2045-2322},
+  month     = {Oct},
+  day       = {08}
 }
-
-
+```
